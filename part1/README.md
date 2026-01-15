@@ -1,3 +1,4 @@
+An array of anecdotes showing number of clicks for every anecdote with its highest clicks being displayed too.
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
